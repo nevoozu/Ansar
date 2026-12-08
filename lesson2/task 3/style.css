@@ -1,0 +1,14 @@
+.profile {
+    width: 400px;
+    background-color: lightblue;
+}
+
+.contacts {
+    width: 400px;
+    background-color: lightgreen;
+}
+
+.skills {
+    width: 400px;
+    background-color: lightyellow;
+}
