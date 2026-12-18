@@ -1,0 +1,36 @@
+.card {
+    width: 200px;
+    padding: 15px;
+    box-sizing: border-box;
+    border: 2px solid gray;
+    margin: 10px;
+    display: inline-block;
+    border-radius: 8px;
+}
+
+img {
+    width: 160px;
+    height: 120px;
+}
+
+.title {
+    color: darkblue;
+    margin-top: 8px;
+}
+
+.price {
+    color: red;
+    margin-top: 5px;
+}
+
+.buy-btn {
+    background-color: orange;
+    color: white;
+    padding: 8px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.buy-btn:hover {
+    background-color: darkorange;
+}
